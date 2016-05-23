@@ -1,4 +1,10 @@
-### # 2016/05/22 - Tasks for today
+### 2016/05/23 - Tasks for Today
+- Finish work getting script to run in post build Jenkins
+- Find out a way to get the logging of the jetty server to a known location
+- Find out why server port isn't starting.
+- Get spark job to run remotely!!
+
+### 2016/05/22 - Tasks for today
 - Get spark itcase web running on toot-wk-1
 - Work out method to fairly automatically deploy code to toot-wk-1
 - Update maven project to use proxy like chrome based on config settings.
