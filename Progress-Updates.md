@@ -1,3 +1,9 @@
+### 2016/06/30 - Progress Updates
+- Now have working release pipeline to get code out to central Maven repo
+- Switched packages to solutions.deepfield to match release guidelines
+- Added some documentation
+- Will now begin looking for more things required to "operationalise" this work for real use
+
 ### 2016/05/23 - Tasks for Today
 - Finish work getting script to run in post build Jenkins
 - Find out a way to get the logging of the jetty server to a known location
@@ -22,4 +28,4 @@
 - Continue trying to get eclipse working well with git
 - Get Jenkins building the code and deploying the zip
 - Write a kill script to stop the spark-itcase server after an integration build
-- Update the maven project to us a proxy
+- Update the maven project to use a proxy
