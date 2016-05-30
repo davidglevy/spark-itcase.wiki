@@ -1,4 +1,4 @@
-### 2016/06/30 - Progress Updates
+### 2016/05/30 - Progress Updates
 - Now have working release pipeline to get code out to central Maven repo
 - Switched packages to solutions.deepfield to match release guidelines
 - Added some documentation
